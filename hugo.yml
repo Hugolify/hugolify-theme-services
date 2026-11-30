@@ -28,6 +28,7 @@ params:
           lucide: handshake
           material_icons: business_center
           material_symbols: business_center
+        path: "{{slug}}"
         sortable_fields: [weight, title]
 
   # Image
